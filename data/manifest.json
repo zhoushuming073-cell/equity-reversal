@@ -1,0 +1,27 @@
+{
+  "source": "Alpaca Market Data, SIP, 1Day, US equities",
+  "currency": "USD",
+  "session_timezone": "America/New_York",
+  "snapshot": "2026-12-16",
+  "first": "2022-01-03",
+  "last": "2026-12-15",
+  "sessions": 1243,
+  "common_start": "2022-08-08",
+  "common_sessions": 1094,
+  "symbols": 28,
+  "rows": 34497,
+  "group_rows": {
+    "A": 18338,
+    "B": 12430,
+    "C": 3729
+  },
+  "excluded_pre_merger_rows": 189,
+  "split_adjustments": 8,
+  "dividend_days": 219,
+  "calendar_sha256": "0be7a98eb850eb09ede4d64dd1222c4f866f4fe2871541d576d13cf21e9a6a1d",
+  "archive": "daily-20261215.zip.aesgcm",
+  "cipher": "AES-256-GCM",
+  "archive_bytes": 1133483,
+  "archive_sha256": "c698f0f1b9e929e1ceacee855cc7bef8b35ed02af6e4d18dfbae50a1e0fb4bc5",
+  "zip_sha256": "508dc1e64413d2bf12f117e4339e84c617844c5bd36a57bddc7a7ca75523f2bd"
+}

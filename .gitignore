@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env*
+*.key
+*.pem
+*.zip
+data/*
+!data/*.aesgcm
+!data/coverage.csv
+!data/manifest.json
